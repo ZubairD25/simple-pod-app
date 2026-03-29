@@ -9,4 +9,4 @@ spec:
     - name: nginx-container  # Container name
       image: nginx:latest    # Docker image to run
       ports:
-        - containerPort: 80  # Port exposed by the container
+        - containerPort: 90  # Port exposed by the container
